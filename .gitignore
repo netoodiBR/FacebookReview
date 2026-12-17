@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Local collections
+data/raw/reviews_latest.csv
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# default
+/shelf/
+/workspace.xml
